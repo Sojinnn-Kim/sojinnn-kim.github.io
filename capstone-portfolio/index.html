@@ -22,14 +22,14 @@ header p.k { color: var(--accent); font-weight: 700; font-size: 14px; margin: 0 
 h1 { font-size: 44px; line-height: 1.2; margin: 0 0 14px; letter-spacing: -.02em; }
 header p.lead { font-size: 18px; color: var(--sub); margin: 0; max-width: 680px; }
 section { padding: 52px 0 0; }
-h2 { font-size: 26px; margin: 0 0 6px; letter-spacing: -.02em; }
+h2 { font-size: 26px; margin: 0 0 18px; letter-spacing: -.02em; }
 h2 i { font-style: normal; color: var(--accent); font-size: 14px; letter-spacing: .1em; display: block; }
-.note { color: var(--sub); margin: 0 0 22px; }
+.note { color: var(--sub); margin: -8px 0 22px; }
 .picks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .pick { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 14px 18px; }
 .frame { display: block; position: relative; height: 300px; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
 .frame iframe { position: absolute; left: 0; top: 0; width: 1280px; height: 1200px; border: 0; transform: scale(.25); transform-origin: 0 0; pointer-events: none; }
-.pick h3 { margin: 14px 4px 2px; font-size: 18px; }
+.pick h3 { margin: 14px 4px 10px; font-size: 18px; }
 .pick p { margin: 0 4px 12px; color: var(--sub); font-size: 14.5px; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 4px; font-size: 14px; }
 .links a { border: 1px solid var(--line); border-radius: 8px; padding: 5px 11px; }
@@ -84,19 +84,16 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
 <header>
   <p class="k">통계데이터캡스톤디자인</p>
   <h1>포트폴리오 만들기</h1>
-  <p class="lead">시안 고르기 → 틀 내려받기 → 내용 채우기 → GitHub에 올려 내 주소 만들기</p>
 </header>
 
 <section id="pick">
   <h2><i>01</i>시안 고르기</h2>
-  <p class="note">같은 내용, 세 가지 디자인. 예시 확인 후 마음에 드는 시안의 틀 내려받기</p>
   <div class="picks">
 <article class="pick">
   <a class="frame" href="예시/예시_1_문서형.html" target="_blank" aria-label="문서형 예시 열기">
     <iframe src="예시/예시_1_문서형.html" loading="lazy" tabindex="-1" title="문서형 미리보기"></iframe>
   </a>
   <h3>1. 문서형</h3>
-  <p>밝은 바탕에 글 중심. 차분한 편집.</p>
   <div class="links">
     <a href="예시/예시_1_문서형.html" target="_blank">학생 예시 ↗</a>
     <a class="down" href="틀/틀_1_문서형.html" download>틀 내려받기 ↓</a>
@@ -107,7 +104,6 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
     <iframe src="예시/예시_2_카드형.html" loading="lazy" tabindex="-1" title="카드형 미리보기"></iframe>
   </a>
   <h3>2. 카드형</h3>
-  <p>어두운 바탕에 프로젝트 카드와 숫자 강조.</p>
   <div class="links">
     <a href="예시/예시_2_카드형.html" target="_blank">학생 예시 ↗</a>
     <a class="down" href="틀/틀_2_카드형.html" download>틀 내려받기 ↓</a>
@@ -118,7 +114,6 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
     <iframe src="예시/예시_3_연표형.html" loading="lazy" tabindex="-1" title="연표형 미리보기"></iframe>
   </a>
   <h3>3. 연표형</h3>
-  <p>왼쪽에 소개, 오른쪽에 시간 순서로 내려가는 구성.</p>
   <div class="links">
     <a href="예시/예시_3_연표형.html" target="_blank">학생 예시 ↗</a>
     <a class="down" href="틀/틀_3_연표형.html" download>틀 내려받기 ↓</a>
@@ -132,7 +127,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
   <ol class="steps">
     <li><b>틀을 내려받아 새 폴더에 넣습니다.</b><span>사진을 쓸 때는 사진 파일도 같은 폴더에 넣습니다.</span></li>
     <li><b>틀 파일을 VS Code나 메모장으로 엽니다.</b><span>VS Code에서는 확장 "Live Preview"를 설치하고 오른쪽 위 미리보기 아이콘을 누르면 고치는 화면 옆에 결과가 바로 보입니다.</span></li>
-    <li><b>내용을 채웁니다.</b><span>파일 위쪽의 <code>const 내용 = { ... };</code> 부분만 고칩니다. 아래 두 방법 중 하나를 씁니다.</span>
+    <li><b>내용을 채웁니다.</b><span>파일 위쪽의 <code>const 내용 = { ... };</code> 부분만 고칩니다.</span>
       <p class="way">방법 1. 직접 채우기</p>
       <span>따옴표 안의 글자만 바꾸고 따옴표, 쉼표, 괄호는 그대로 둡니다. 색을 바꾸려면 <code>강조색</code> 칸에 색 번호를 적습니다. 예: <code>"#1f4fd8"</code></span>
 <pre>const 내용 = {
@@ -144,7 +139,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
   ],
 };</pre>
       <p class="way">방법 2. ChatGPT에 맡기기</p>
-      <span>모델 선택 메뉴에서 추론 성능이 가장 높은 모델을 고릅니다. 복사 버튼을 눌러 대화창에 붙여 넣습니다.</span>
+      <span>모델 선택 메뉴에서 추론 성능이 가장 높은 모델을 고릅니다.</span>
       
 <details class="prompt" open>
   <summary>요청문 1. 내용 채우기</summary>
@@ -215,7 +210,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
         <li><label><input type="checkbox"><div><b>개인정보</b><span>전화번호, 학번, 집 주소, 팀원 이름, 비공개 자료의 원본 수치 삭제</span></div></label></li>
       </ul>
     </li>
-    <li><b>GitHub에 올려 주소를 만들고, 주소를 제출합니다.</b><span>계정 만들기부터 주소 확인까지 따로 정리했습니다.</span>
+    <li><b>GitHub에 올려 주소를 만들고, 주소를 제출합니다.</b>
       <p class="way"><a class="go" href="github.html">GitHub에 올려 주소 만들기 →</a></p>
     </li>
   </ol>
@@ -223,7 +218,6 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
 
 <section id="sample">
   <h2><i>03</i>작성 예시</h2>
-  <p class="note">학생 예시(김안양)의 칸별 문장. 김안양은 가상의 학생, 프로젝트와 숫자는 지어낸 예시</p>
   <div class="scroll"><table>
     <tr><th>칸</th><th>예시</th></tr>
     <tr><td>한 줄 소개</td><td>질문에서 시작해, 숫자로 답합니다.</td></tr>
