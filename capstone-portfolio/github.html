@@ -20,7 +20,6 @@ nav .me { color: var(--ink); font-weight: 800; margin-right: auto; }
 header { padding: 56px 0 8px; }
 header p.k { color: var(--accent); font-weight: 700; font-size: 14px; margin: 0 0 8px; }
 h1 { font-size: 40px; line-height: 1.25; margin: 0 0 14px; letter-spacing: -.02em; }
-header p.lead { font-size: 18px; color: var(--sub); margin: 0; }
 .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; padding: 0; list-style: none; font-size: 14px; }
 .toc a { display: block; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 4px 13px; color: var(--ink); }
 section { padding: 48px 0 0; }
@@ -34,6 +33,11 @@ kbd { font: inherit; font-size: 14px; font-weight: 700; background: #efeadf; bor
 code { font-family: Menlo, Consolas, monospace; font-size: 13.5px; background: #efeadf; padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 .box { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin: 12px 0 0; font-size: 15px; }
 .box b { display: block; }
+ul.plain { margin: 0 0 12px; padding-left: 20px; }
+ul.plain li { margin: 2px 0; }
+.box ul.plain, td ul.plain { margin: 2px 0 0; }
+ul.plain.lead { font-size: 17px; color: var(--sub); }
+ul.plain.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px 14px 38px; }
 /* 화면 약도 */
 figure { margin: 14px 0 0; }
 figcaption { font-size: 13px; color: var(--sub); margin-top: 6px; }
@@ -71,7 +75,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
 <header>
   <p class="k">통계데이터캡스톤디자인</p>
   <h1>GitHub에 올려 주소 만들기</h1>
-  <p class="lead">채운 포트폴리오 파일을 GitHub에 올리면 <code>https://아이디.github.io/portfolio/</code> 주소가 생깁니다. 명령어 없이 브라우저에서 끝납니다.</p>
+  <ul class="plain lead"><li>결과: <code>https://아이디.github.io/portfolio/</code> 모양의 내 포트폴리오 주소</li><li>방법: 브라우저에서 파일 올리기. 명령어 없음</li></ul>
   <ul class="toc">
     <li><a href="#s1">1. 준비물</a></li><li><a href="#s2">2. 계정 만들기</a></li><li><a href="#s3">3. 저장소 만들기</a></li>
     <li><a href="#s4">4. 파일 이름 바꾸기</a></li><li><a href="#s5">5. 파일 올리기</a></li><li><a href="#s6">6. 주소 켜기</a></li>
@@ -81,12 +85,12 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
 
 <section id="s1">
   <h2><i>01</i>준비물</h2>
-  <ol class="do">
+  <ul class="plain card">
     <li>내용을 채운 포트폴리오 HTML 파일 1개</li>
-    <li>사진 파일 <small>사진 칸을 비워 둔 경우에는 필요 없습니다.</small></li>
-    <li>졸업 뒤에도 쓸 개인 이메일 주소 <small>학교 이메일은 졸업 뒤 쓰지 못할 수 있습니다.</small></li>
-  </ol>
-  <div class="box"><b>GitHub 화면은 영어입니다.</b>아래 설명에서 <kbd>이런 모양</kbd>으로 적은 글자는 화면에 보이는 버튼과 메뉴의 이름입니다. 그림은 실제 화면을 단순하게 그린 약도이고, 주황색 테두리가 누를 곳입니다.</div>
+    <li>사진 파일 (사진 칸을 비워 둔 경우 불필요)</li>
+    <li>졸업 뒤에도 쓸 개인 이메일 주소 (학교 이메일은 졸업 뒤 사용이 막힐 수 있음)</li>
+  </ul>
+  <div class="box"><b>읽는 법</b><ul class="plain"><li>GitHub 화면: 영어</li><li><kbd>이런 모양</kbd>: 화면에 보이는 버튼과 메뉴의 이름</li><li>그림: 실제 화면을 단순하게 그린 약도. 주황색 테두리가 누를 곳</li></ul></div>
 </section>
 
 <section id="s2">
@@ -99,12 +103,12 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
     <li>이메일로 온 인증 번호를 입력합니다. <small>메일이 보이지 않으면 스팸함을 확인합니다.</small></li>
     <li>가입 뒤에 나오는 질문과 요금제 선택은 건너뛰거나 무료(Free)를 고릅니다.</li>
   </ol>
-  <div class="box"><b>사용자 이름은 신중하게 정합니다.</b>사용자 이름이 포트폴리오 주소에 그대로 들어가고 이력서에도 적게 됩니다. 본인 이름을 바탕으로 짓습니다.</div>
+  <div class="box"><b>사용자 이름</b><ul class="plain"><li>포트폴리오 주소와 이력서에 그대로 들어가는 이름</li><li>본인 이름을 바탕으로 짓기</li></ul></div>
 </section>
 
 <section id="s3">
   <h2><i>03</i>저장소 만들기</h2>
-  <p>저장소(repository)는 파일을 올려 두는 폴더입니다.</p>
+  <ul class="plain"><li>저장소(repository): 파일을 올려 두는 폴더</li></ul>
   <ol class="do">
     <li>로그인한 화면의 오른쪽 위에서 <kbd>+</kbd>를 누르고 <kbd>New repository</kbd>를 고릅니다.</li>
     <li><kbd>Repository name</kbd> 칸에 <code>portfolio</code>라고 입력합니다. <small>영문, 숫자, 하이픈만 씁니다. 이 이름이 주소의 뒷부분이 됩니다.</small></li>
@@ -131,7 +135,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
     <li>채운 포트폴리오 파일의 이름을 <code>index.html</code>로 바꿉니다. <small>파일 이름에 <code>.html</code>이 보이지 않는 컴퓨터에서는 이름을 <code>index</code>로만 바꿉니다.</small></li>
     <li>사진 파일의 이름이 포트폴리오의 <code>사진</code> 칸에 적은 이름과 글자 하나까지 같은지 확인합니다. <small>대문자와 소문자도 구분합니다. <code>photo.JPG</code>와 <code>photo.jpg</code>는 다른 파일입니다.</small></li>
   </ol>
-  <div class="box"><b>이름을 index.html로 바꾸는 이유</b>주소를 열었을 때 맨 먼저 보여 줄 파일의 이름이 <code>index.html</code>로 정해져 있습니다. 다른 이름이면 주소를 열어도 화면이 나오지 않습니다.</div>
+  <div class="box"><b>index.html</b><ul class="plain"><li>주소를 열 때 맨 먼저 보여 주는 파일의 정해진 이름</li><li>다른 이름이면 주소를 열어도 화면이 나오지 않음</li></ul></div>
 </section>
 
 <section id="s5">
@@ -156,7 +160,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
 
 <section id="s6">
   <h2><i>06</i>주소 켜기</h2>
-  <p>올린 파일을 웹 주소로 열 수 있게 하는 기능이 GitHub Pages입니다. 처음 한 번만 켜면 됩니다.</p>
+  <ul class="plain"><li>GitHub Pages: 올린 파일을 웹 주소로 여는 기능</li><li>처음 한 번만 설정</li></ul>
   <ol class="do">
     <li>저장소 화면 위쪽 메뉴에서 <kbd>Settings</kbd>를 누릅니다. <small>보이지 않으면 메뉴 오른쪽 끝의 <kbd>…</kbd>을 누르면 나옵니다. 오른쪽 위 내 사진을 눌러 나오는 Settings와 다른 것입니다.</small></li>
     <li>왼쪽 목록에서 <kbd>Pages</kbd>를 누릅니다.</li>
@@ -191,7 +195,7 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
     <li>휴대폰에서도 주소를 열어 봅니다.</li>
     <li>주소를 복사해 제출합니다.</li>
   </ol>
-  <div class="box"><b>누구나 볼 수 있는 주소입니다.</b>전화번호, 학번, 집 주소, 팀원 이름이 들어 있지 않은지 올리기 전에 확인합니다.</div>
+  <div class="box"><b>공개 주소</b><ul class="plain"><li>누구나 볼 수 있음</li><li>올리기 전 확인: 전화번호, 학번, 집 주소, 팀원 이름</li></ul></div>
 </section>
 
 <section id="s8">
@@ -208,11 +212,11 @@ footer { padding: 56px 0 64px; color: var(--sub); font-size: 13px; }
   <h2><i>09</i>막힐 때</h2>
   <table>
     <tr><th style="width:36%">증상</th><th>확인할 것</th></tr>
-    <tr><td>주소를 열면 404 화면이 나온다</td><td>파일 이름이 정확히 <code>index.html</code>인지, 6장의 <kbd>Save</kbd>를 눌렀는지 확인하고 10분 뒤 다시 엽니다.</td></tr>
-    <tr><td>Pages 화면에 주소가 나오지 않는다</td><td>저장소가 <kbd>Public</kbd>인지 확인합니다. Private이면 <kbd>Settings</kbd> 맨 아래 <kbd>Change visibility</kbd>에서 Public으로 바꿉니다.</td></tr>
-    <tr><td>사진이 나오지 않는다</td><td>사진 파일을 함께 올렸는지, 파일 이름이 <code>사진</code> 칸과 대소문자까지 같은지 확인합니다.</td></tr>
-    <tr><td>화면이 하얗게 빈다</td><td>내용 부분에서 따옴표나 쉼표가 빠진 곳이 있습니다. 컴퓨터에서 파일을 더블클릭해 먼저 확인합니다.</td></tr>
-    <tr><td>고쳤는데 예전 화면이 보인다</td><td>강력 새로고침을 합니다. 그래도 같으면 10분 뒤 다시 엽니다.</td></tr>
+    <tr><td>주소를 열면 404 화면이 나온다</td><td><ul class="plain"><li>파일 이름이 정확히 <code>index.html</code>인지 확인</li><li>6장의 <kbd>Save</kbd>를 눌렀는지 확인</li><li>10분 뒤 다시 열기</li></ul></td></tr>
+    <tr><td>Pages 화면에 주소가 나오지 않는다</td><td><ul class="plain"><li>저장소가 <kbd>Public</kbd>인지 확인</li><li>Private이면 <kbd>Settings</kbd> 맨 아래 <kbd>Change visibility</kbd>에서 Public으로 변경</li></ul></td></tr>
+    <tr><td>사진이 나오지 않는다</td><td><ul class="plain"><li>사진 파일을 함께 올렸는지 확인</li><li>파일 이름이 <code>사진</code> 칸과 대소문자까지 같은지 확인</li></ul></td></tr>
+    <tr><td>화면이 하얗게 빈다</td><td><ul class="plain"><li>원인: 내용 부분의 따옴표나 쉼표 누락</li><li>컴퓨터에서 파일을 더블클릭해 먼저 확인</li></ul></td></tr>
+    <tr><td>고쳤는데 예전 화면이 보인다</td><td><ul class="plain"><li>강력 새로고침</li><li>그래도 같으면 10분 뒤 다시 열기</li></ul></td></tr>
   </table>
 </section>
 <footer>안양대학교 통계데이터사이언스학과 · 통계데이터캡스톤디자인</footer>
