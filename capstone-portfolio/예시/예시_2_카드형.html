@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오</title>
+<script>
+/* 작성 예시입니다. 김안양은 가상의 학생이고 프로젝트와 숫자도 지어낸 것입니다. */
+const 내용 = {
+  강조색: "",
+
+  이름: "김안양",
+  영문이름: "Anyang Kim",
+  직함: "안양대학교 통계데이터사이언스학과",
+  한줄소개: "질문에서 시작해, 숫자로 답합니다.",
+  분야: "데이터 분석가 지망 · 수요 예측, 회귀분석 · R, Python, SQL",
+  소개글: "교통·부동산·상권 자료를 R과 Python으로 분석했습니다. 예측 모형을 만들 때 단순한 기준 모형과 먼저 비교합니다. 데이터 분석 직무를 준비하고 있습니다.",
+  사진: "",
+
+  숫자: [
+    { 값: "22%", 설명: "기준 모형 대비 예측 오차 감소" },
+    { 값: "3건", 설명: "분석 프로젝트" },
+    { 값: "장려상", 설명: "교내 데이터 분석 경진대회" }
+  ],
+
+  프로젝트제목: "프로젝트",
+  프로젝트: [
+    {
+      제목: "공공자전거 대여소별 시간대 수요 예측",
+      구분: "캡스톤디자인",
+      기간: "2026.9 – 2026.12",
+      요약: "대여소별로 다음 날 시간대별 대여 건수를 예측해 자전거 재배치 우선순위를 제시",
+      세부: [
+        ["문제", "출퇴근 시간에 자전거가 비는 대여소를 하루 전에 찾아 재배치 순서를 정한다."],
+        ["자료", "서울 열린데이터광장 공공자전거 대여 이력 2025년 1–12월, 312만 행 11열. 기상청 시간별 날씨 자료를 결합."],
+        ["방법", "요일·시간·날씨·전주 대여량 변수 생성, LightGBM 회귀, 마지막 2개월을 검증 자료로 분리, 평가 지표는 평균절대오차."],
+        ["결과", "검증 자료 평균절대오차 3.2대. 전주 같은 요일 평균을 쓴 기준 모형 4.1대보다 22% 감소."],
+        ["내 역할", "4인 팀에서 날씨 자료 결합과 변수 생성, 모형 학습과 검증을 담당."]
+      ],
+      링크: "https://github.com/",
+      링크이름: "코드와 보고서 보기"
+    },
+    {
+      제목: "안양시 아파트 실거래가 회귀분석",
+      구분: "수업 과제 · 응용회귀분석",
+      기간: "2026.4 – 2026.6",
+      요약: "면적·층·건축 연도·역까지 거리로 거래 가격을 설명하는 회귀모형 적합",
+      세부: [
+        ["문제", "같은 단지 안에서 층과 면적에 따라 가격이 얼마나 달라지는지 수치로 제시한다."],
+        ["자료", "국토교통부 실거래가 공개시스템 안양시 2024년 거래 4,812건 9열."],
+        ["방법", "가격 로그 변환, 다중회귀, 분산팽창계수로 다중공선성 점검, 잔차 그림으로 가정 확인."],
+        ["결과", "수정 결정계수 0.78. 전용면적 1㎡ 증가에 가격 1.1% 상승, 역까지 거리 100m 증가에 0.9% 하락."],
+        ["내 역할", "개인 과제. 자료 수집부터 보고서 작성까지 전 과정 수행."]
+      ],
+      링크: "https://github.com/",
+      링크이름: "보고서 보기"
+    },
+    {
+      제목: "편의점 상권 유형 군집화",
+      구분: "교내 경진대회",
+      기간: "2025.10 – 2025.11",
+      요약: "행정동별 유동 인구와 매출 자료로 상권을 유형화하고 유형별 주력 상품군을 제안",
+      세부: [
+        ["문제", "신규 점포를 낼 행정동의 상권 유형을 미리 알고 진열 상품을 정한다."],
+        ["자료", "서울시 상권분석서비스 2024년 분기별 자료, 행정동 424곳 18열."],
+        ["방법", "변수 표준화, k-메도이드 군집화, 실루엣 계수로 군집 수 선택."],
+        ["결과", "4개 군집, 평균 실루엣 계수 0.41. 주거형·업무형·유흥형·대학가형으로 해석."],
+        ["내 역할", "3인 팀에서 군집화와 군집별 특성 표·지도 작성을 담당."]
+      ],
+      링크: "",
+      링크이름: ""
+    }
+  ],
+
+  역량제목: "분석 도구",
+  역량: [
+    { 이름: "언어", 항목: ["R", "Python", "SQL"] },
+    { 이름: "분석 방법", 항목: ["회귀분석", "트리 기반 예측 모형", "군집화", "교차검증"] },
+    { 이름: "도구", 항목: ["pandas", "scikit-learn", "LightGBM", "ggplot2", "Git"] }
+  ],
+
+  이력제목: "학력·수상·활동",
+  이력: [
+    { 기간: "2023.3 – 2027.2", 제목: "통계데이터사이언스학과 학사 (졸업 예정)", 기관: "안양대학교", 설명: "회귀분석, 응용회귀분석, 통계데이터캡스톤디자인, 데이터마이닝 수강" },
+    { 기간: "2025.11", 제목: "통계 데이터 분석 경진대회 장려상", 기관: "안양대학교 통계데이터사이언스학과", 설명: "편의점 상권 유형 군집화" },
+    { 기간: "2025.9", 제목: "데이터분석 준전문가 (ADsP)", 기관: "한국데이터산업진흥원", 설명: "" },
+    { 기간: "2024.3 – 2025.12", 제목: "데이터 분석 학술 동아리", 기관: "안양대학교", 설명: "주 1회 공개 자료 분석 발표, 2025년 학습 부장" }
+  ],
+
+  연락처: [
+    { 이름: "이메일", 표시: "anyang.kim@example.com", 주소: "mailto:anyang.kim@example.com" },
+    { 이름: "GitHub", 표시: "github.com/anyang-kim", 주소: "https://github.com/" }
+  ]
+};
+</script>
+<style>
+:root { --accent: #5eead4; --bg: #0c1220; --card: #151d30; --ink: #eef2f8; --sub: #94a0b8; --line: #263049; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.7; word-break: keep-all;
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 16px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+nav { position: sticky; top: 0; background: rgba(12, 18, 32, .9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); z-index: 5; }
+nav .wrap { display: flex; gap: 24px; padding-top: 14px; padding-bottom: 14px; font-size: 14px; flex-wrap: wrap; }
+nav a { color: var(--sub); }
+nav .me { color: var(--ink); font-weight: 800; margin-right: auto; }
+header { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; padding: 84px 0 56px; }
+.role { display: inline-block; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 4px 14px; font-size: 13px; margin: 0 0 22px; }
+h1 { font-size: 64px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -.03em; font-weight: 800; }
+.en { color: var(--sub); font-size: 18px; margin: 0 0 26px; letter-spacing: .04em; }
+.lead { font-size: 23px; line-height: 1.55; margin: 0 0 14px; font-weight: 600; }
+.field { font-size: 15px; font-weight: 700; color: var(--accent); margin: 0 0 14px; }
+.intro { color: var(--sub); margin: 0; max-width: 640px; }
+.photo { width: 300px; height: 380px; object-fit: cover; border-radius: 20px; border: 1px solid var(--line); }
+.photo-empty { display: flex; align-items: center; justify-content: center; background: linear-gradient(140deg, var(--card), #1e2a47); color: var(--accent); font-size: 110px; font-weight: 800; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.stats div { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+.stats b { display: block; font-size: 38px; line-height: 1.2; color: var(--accent); font-weight: 800; }
+.stats span { color: var(--sub); font-size: 14px; }
+section { padding: 72px 0 0; }
+h2 { font-size: 30px; margin: 0 0 26px; letter-spacing: -.02em; display: flex; align-items: baseline; gap: 14px; }
+h2 i { font-style: normal; font-size: 14px; color: var(--accent); letter-spacing: .1em; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; transition: transform .15s, border-color .15s; }
+.card:hover { transform: translateY(-3px); border-color: var(--accent); }
+.card .meta { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--sub); margin-bottom: 14px; }
+.tag { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); border-radius: 6px; padding: 2px 9px; font-weight: 700; }
+.card h3 { font-size: 18px; line-height: 1.45; margin: 0 0 10px; }
+.card p { margin: 0 0 14px; color: var(--sub); font-size: 15px; }
+.detail { margin: 0 0 16px; font-size: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+.detail dt { color: var(--accent); font-size: 12px; font-weight: 700; margin-top: 8px; }
+.detail dd { margin: 0; color: var(--ink); }
+.more { margin-top: auto; font-size: 14px; font-weight: 700; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.group { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+.group h3 { margin: 0 0 14px; font-size: 17px; }
+.group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.group li { border: 1px solid var(--line); border-radius: 8px; padding: 5px 11px; font-size: 14px; color: var(--sub); }
+.rows { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 8px 26px; }
+.row { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.row .when { color: var(--accent); font-size: 14px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+.row b { display: block; }
+.row span { display: block; color: var(--sub); font-size: 14.5px; }
+.contact { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.contact li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; }
+.c-name { display: block; color: var(--sub); font-size: 13px; }
+footer { padding: 64px 0; color: var(--sub); font-size: 13px; }
+@media (max-width: 800px) {
+  header { grid-template-columns: 1fr; padding-top: 48px; }
+  .photo { width: 180px; height: 228px; order: -1; }
+  h1 { font-size: 44px; } .lead { font-size: 19px; }
+  .row { grid-template-columns: 1fr; gap: 2px; }
+  .cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script>
+// 아래는 화면을 그리는 부분입니다. 고치지 않아도 됩니다.
+const 글 = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const 목록 = (a, f) => (a || []).map(f).join("");
+if (내용.강조색) document.documentElement.style.setProperty("--accent", 내용.강조색);
+document.title = 내용.이름 + " 포트폴리오";
+const 사진 = () => 내용.사진
+  ? `<img class="photo" src="${글(내용.사진)}" alt="${글(내용.이름)} 사진">`
+  : `<div class="photo photo-empty">${글((내용.이름 || "").slice(0, 1))}</div>`;
+const 분야 = () => 내용.분야 ? `<p class="field">${글(내용.분야)}</p>` : "";
+const 세부표 = p => (p.세부 && p.세부.length)
+  ? `<dl class="detail">${목록(p.세부, d => `<dt>${글(d[0])}</dt><dd>${글(d[1])}</dd>`)}</dl>` : "";
+const 링크 = p => p.링크
+  ? `<a class="more" href="${글(p.링크)}" target="_blank" rel="noopener">${글(p.링크이름 || "자세히 보기")} ↗</a>` : "";
+const 연락처 = () => 목록(내용.연락처, c =>
+  `<li><span class="c-name">${글(c.이름)}</span><a href="${글(c.주소)}" target="_blank" rel="noopener">${글(c.표시)}</a></li>`);
+document.getElementById("page").innerHTML = `
+<nav><div class="wrap">
+  <a class="me" href="#top">${글(내용.이름)}</a>
+  <a href="#work">${글(내용.프로젝트제목)}</a><a href="#skill">${글(내용.역량제목)}</a>
+  <a href="#record">${글(내용.이력제목)}</a><a href="#contact">연락처</a>
+</div></nav>
+<div class="wrap" id="top">
+  <header>
+    <div>
+      <p class="role">${글(내용.직함)}</p>
+      <h1>${글(내용.이름)}</h1>
+      <p class="en">${글(내용.영문이름)}</p>
+      <p class="lead">${글(내용.한줄소개)}</p>
+      ${분야()}
+      <p class="intro">${글(내용.소개글)}</p>
+    </div>
+    ${사진()}
+  </header>
+  <div class="stats">${목록(내용.숫자, n => `<div><b>${글(n.값)}</b><span>${글(n.설명)}</span></div>`)}</div>
+
+  <section id="work">
+    <h2><i>01</i>${글(내용.프로젝트제목)}</h2>
+    <div class="cards">${목록(내용.프로젝트, p => `<article class="card">
+      <div class="meta"><span class="tag">${글(p.구분)}</span><span>${글(p.기간)}</span></div>
+      <h3>${글(p.제목)}</h3>
+      <p>${글(p.요약)}</p>
+      ${세부표(p)}${링크(p)}
+    </article>`)}</div>
+  </section>
+
+  <section id="skill">
+    <h2><i>02</i>${글(내용.역량제목)}</h2>
+    <div class="groups">${목록(내용.역량, g => `<div class="group"><h3>${글(g.이름)}</h3><ul>${목록(g.항목, x => `<li>${글(x)}</li>`)}</ul></div>`)}</div>
+  </section>
+
+  <section id="record">
+    <h2><i>03</i>${글(내용.이력제목)}</h2>
+    <div class="rows">${목록(내용.이력, r => `<div class="row"><div class="when">${글(r.기간)}</div><div><b>${글(r.제목)}</b><span>${글(r.기관)}</span>${r.설명 ? `<span>${글(r.설명)}</span>` : ""}</div></div>`)}</div>
+  </section>
+
+  <section id="contact">
+    <h2><i>04</i>연락처</h2>
+    <ul class="contact">${연락처()}</ul>
+  </section>
+  <footer>${글(내용.이름)} · ${글(내용.영문이름)}</footer>
+</div>`;
+</script>
+</body>
+</html>
